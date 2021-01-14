@@ -3,10 +3,6 @@
 
 ![poster](https://i.imgur.com/6mrEbZN.png)
 
-# promotional Materials
-
-![promotional material](https://i.imgur.com/8vmP2VZ.png)
-
 # Link to Prototype
 
  [Legend starts from this link: SPYA.](https://moonerr.github.io/SPYA/ )
